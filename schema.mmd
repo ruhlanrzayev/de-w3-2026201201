@@ -1,0 +1,47 @@
+erDiagram
+    dim_date ||--o{ fact_event : date_key
+    dim_person ||--o{ fact_event : person_key
+    dim_item ||--o{ fact_event : item_key
+    dim_branch ||--o{ fact_event : branch_key
+
+    fact_event {
+        int event_id PK
+        int date_key FK
+        int person_key FK
+        int item_key FK
+        int branch_key FK
+        smallint quantity
+        decimal revenue
+    }
+    dim_date {
+        int date_key PK
+        date full_date
+        smallint year
+        smallint quarter
+        smallint month
+        varchar month_name
+        smallint day
+        smallint day_of_week
+        boolean is_weekend
+    }
+    dim_person {
+        int person_key PK
+        int person_id
+        varchar name
+        varchar branch
+        varchar plan
+        date valid_from
+        date valid_to
+        boolean is_current
+    }
+    dim_item {
+        int item_key PK
+        int item_id
+        varchar title
+        varchar category
+        decimal price
+    }
+    dim_branch {
+        int branch_key PK
+        varchar branch_name
+    }
