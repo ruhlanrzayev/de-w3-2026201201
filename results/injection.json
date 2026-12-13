@@ -1,0 +1,16 @@
+{
+  "normal_unsafe": 8481,
+  "or_unsafe": 25000,
+  "union_unsafe": [
+    [
+      "1",
+      "gizli_parol_123",
+      "0.00"
+    ]
+  ],
+  "normal_safe": 8481,
+  "or_safe": 0,
+  "union_safe": 0,
+  "attack_or": "x' OR '1'='1",
+  "attack_union": "x' UNION SELECT user_id, secret, 0 FROM admin_users --"
+}

@@ -1,0 +1,12 @@
+{
+  "date_range": [
+    "2026-01-01",
+    "2026-12-31"
+  ],
+  "counts": {
+    "dim_date": 365,
+    "dim_branch": 3,
+    "dim_item": 300,
+    "dim_person": 800
+  }
+}

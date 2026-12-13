@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "dim_date": 365,
+    "dim_branch": 3,
+    "dim_item": 300,
+    "dim_person": 838,
+    "fact_event": 25000
+  },
+  "csv_event_rows": 25000,
+  "total_revenue": "1321689.48"
+}

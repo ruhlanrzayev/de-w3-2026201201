@@ -1,0 +1,6 @@
+{
+  "query": "b_top_items_monthly.sql",
+  "before_ms": 6.7310000013094395,
+  "after_ms": 6.3658999861218035,
+  "plan_same": true
+}

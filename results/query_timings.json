@@ -1,0 +1,9 @@
+{
+  "scd2_history.sql": 1.747100002830848,
+  "a_monthly_by_branch.sql": 5.893699999433011,
+  "b_top_items_monthly.sql": 6.610600015847012,
+  "c_monthly_growth.sql": 6.2867999949958175,
+  "d_unused_items.sql": 1.4525000005960464,
+  "d2_item_usage_check.sql": 1.5304000116884708,
+  "e_scd2_vs_scd1.sql": 3.775999997742474
+}
